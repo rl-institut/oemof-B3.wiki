@@ -39,5 +39,5 @@ This issue serves as a collection of todos for the release process of v0.0.x. We
 * Merge the release branch into the dev branch. (--no-ff)
 * Remove the obsolete release branch.
 * Prepare the dev branch for further development: Adapt the version number at (e.g. from 0.2.1 to 0.2.2dev). Also add a new whatsnew file and a link in the [whatsnew.rst file](../tree/dev/doc/whats_new.rst). Open the file locally or use the *RAW* button to see the links.
-* Edit-Zenodo-entry
+* Edit-Zenodo-entry: Go to Zenodo and add a new version. Update the source code files and version number. Practice on the sandbox of Zenodo if necessary, as the entry cannot be undone.
 * Close the release issue with informations for the community and relax 
