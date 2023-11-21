@@ -1,6 +1,5 @@
 # Content for the release issue
 
-### Preparation
 This issue serves as a collection of todos for the release process of v0.0.x. We use oemof's how to release as an orientation (See a boiled-down version of the release todos below): https://github.com/oemof/oemof/wiki/How-to-release
 
 ### Preparation
